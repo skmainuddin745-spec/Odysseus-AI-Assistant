@@ -1,0 +1,22 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PRIVATE-CORE PROVENANCE SEAL
+Public Showcase : https://github.com/skmainuddin745-spec/Odysseus-AI-Assistant
+Private Core    : Odysseus-AI-Assistant-Private (restricted access)
+Author          : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright       : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC      : 2026-12-30T14:45:56Z
+Private Commit  : eda35c767116bc4a01a053f61a8c7b2feeee1b37
+Core Snapshot   : 137 tracked files | 3,005,576 bytes
+Root SHA-256    : ef181f78531148f623ca55d83810ef06bf2a3950ad69c1016d44c911eba2cecd
+
+================================================================================
+SUBSYSTEM CATEGORY DIGESTS (SHA-256 — ZERO SOURCE EXPOSURE)
+================================================================================
+.py          |   126 files | a44b752a7c3ee5d42b424217e3eb2909de16005f184add77b2425b3a35695b2d
+.md          |     5 files | 7d990c7afb6fb566704fb46dd8c72a733a1e01549cac2965673132a1da894e34
+(no-ext)     |     2 files | 1e8e70a0b6bafa3ff44c62fb5d2961021c59ac9889d0cc6ff0dacb6a660e1fb1
+.txt         |     2 files | cd500535d93eed9d839e984a0cee6a2a742989220113d187bf68a9a0cc279af5
+.yml         |     1 files | e1452d758a44e850036975a7ceb270948e00a0eda242bb52adde33765911068b
+.toml        |     1 files | 3f57e7b300df3b1b665dd7223cfe96d21336a9ef328e680f1fee335ead17256e
+
+Verification: SK Mainuddin retains the matching private repository snapshot and can
+cryptographically prove authorship and prior-art timestamp against the Root SHA-256 above.
